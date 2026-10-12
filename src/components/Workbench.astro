@@ -14,14 +14,14 @@ const tools = (await getCollection('tools')).sort(byOrder);
 
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
     {tools.map((tool) => (
-        <ToolTile
-          name={tool.data.name}
-          tagline={tool.data.tagline}
-          summary={tool.data.summary}
-          repo={tool.data.repo}
-          site={tool.data.site}
-          status={tool.data.status}
-        />
-      ))}
+      <ToolTile
+        name={tool.data.name}
+        tagline={tool.data.tagline}
+        summary={tool.data.summary}
+        repo={tool.data.repo}
+        site={tool.data.site}
+        status={tool.data.status}
+      />
+    ))}
   </div>
 </section>

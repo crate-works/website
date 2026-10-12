@@ -21,16 +21,16 @@ const statusLabel = status && status[0].toUpperCase() + status.slice(1);
       <a href={titleHref} rel="noopener noreferrer" target="_blank" class="no-underline group-hover:text-accent">{name}</a>
     </h3>
     {statusLabel && (
-        <span class="shrink-0 text-xs uppercase tracking-wide font-medium px-2 py-0.5 rounded-full border border-border text-muted">{statusLabel}</span>
-      )}
+      <span class="shrink-0 text-xs uppercase tracking-wide font-medium px-2 py-0.5 rounded-full border border-border text-muted">{statusLabel}</span>
+    )}
   </div>
 
   <p class="font-medium text-fg">{tagline}</p>
   <p class="text-sm text-muted leading-relaxed flex-1">{summary}</p>
 
   {site && (
-      <a href={repo} rel="noopener noreferrer" target="_blank" class="text-sm text-muted hover:text-fg mt-auto pt-2">
-        Repository &rarr;
-      </a>
-    )}
+    <a href={repo} rel="noopener noreferrer" target="_blank" class="text-sm text-muted hover:text-fg mt-auto pt-2">
+      Repository &rarr;
+    </a>
+  )}
 </article>
