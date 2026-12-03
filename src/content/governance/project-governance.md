@@ -42,4 +42,5 @@ Information disclosed in connection with any project activity, including but not
 Amendments to this governance policy may be made by affirmative vote of 2/3 of all Maintainers across Organisation projects, with approval by the Organisation's [Steering Committee](/governance/steering-committee).
 
 ---
+
 Adapted from [MVG-0.1-beta](https://github.com/github/MVG) by GitHub, licensed under the [CC-BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).

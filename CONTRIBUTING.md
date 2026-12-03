@@ -5,12 +5,12 @@ Suggestions, fixes, and new content are welcome.
 
 ## What lives where
 
-| Path                            | What you can change                                          |
-| ------------------------------- | ------------------------------------------------------------ |
-| `src/content/tools/*.md`        | The tile shown for each tool on the front page. Edit the frontmatter (`tagline`, `summary`, `site`, `status`, `order`) and the file appears or moves on the workbench. |
-| `src/content/posts/*.md`        | Blog posts. Add a new markdown file with `title`, `description`, `pubDate`, and optional `author`, `tags`, `draft`. |
-| `src/content/governance/*.md`   | Organisation-level governance docs (charter, code of conduct, …). **These were imported from [github/MVG](https://github.com/github/MVG) and inherit the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) licence** — see `LICENSE`. |
-| `src/components/`, `src/pages/`, `src/layouts/`, `src/styles/` | Astro components, page templates, layouts, Tailwind 4 entry CSS. Code is MIT-licensed. |
+| Path                                                           | What you can change                                                                                                                                                                                                                           |
+| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/content/tools/*.md`                                       | The tile shown for each tool on the front page. Edit the frontmatter (`tagline`, `summary`, `site`, `status`, `order`) and the file appears or moves on the workbench.                                                                        |
+| `src/content/posts/*.md`                                       | Blog posts. Add a new markdown file with `title`, `description`, `pubDate`, and optional `author`, `tags`, `draft`.                                                                                                                           |
+| `src/content/governance/*.md`                                  | Organisation-level governance docs (charter, code of conduct, …). **These were imported from [github/MVG](https://github.com/github/MVG) and inherit the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) licence** — see `LICENSE`. |
+| `src/components/`, `src/pages/`, `src/layouts/`, `src/styles/` | Astro components, page templates, layouts, Tailwind 4 entry CSS. Code is MIT-licensed.                                                                                                                                                        |
 
 ## Before opening a PR
 

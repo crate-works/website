@@ -51,6 +51,6 @@ If you have a directory of RO-Crate files, the installer downloads a pre-built r
 curl -fsSL https://github.com/crate-works/bowerbird/releases/latest/download/install.sh | bash
 ```
 
-You need `bash`, `curl`, `tar`, and Node 20 or newer — to *build* the viewer. Reading it afterwards needs nothing but a browser.
+You need `bash`, `curl`, `tar`, and Node 20 or newer — to _build_ the viewer. Reading it afterwards needs nothing but a browser.
 
 The code is [on GitHub](https://github.com/crate-works/bowerbird) under MIT, and issues and pull requests are welcome.

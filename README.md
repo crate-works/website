@@ -30,15 +30,15 @@ pnpm dev          # → http://localhost:4321
 
 ## Commands
 
-| Command            | Action                                  |
-| ------------------ | --------------------------------------- |
-| `pnpm dev`         | Start dev server                        |
-| `pnpm build`       | Build static site to `./dist/`          |
-| `pnpm preview`     | Preview the built site                  |
-| `pnpm lint:biome`  | Biome lint + format check               |
-| `pnpm lint:knip`   | Knip unused-code check                  |
-| `pnpm lint:types`  | TypeScript `--noEmit`                   |
-| `pnpm lint:astro`  | `astro check` (template + content)      |
+| Command           | Action                             |
+| ----------------- | ---------------------------------- |
+| `pnpm dev`        | Start dev server                   |
+| `pnpm build`      | Build static site to `./dist/`     |
+| `pnpm preview`    | Preview the built site             |
+| `pnpm lint:biome` | Biome lint + format check          |
+| `pnpm lint:knip`  | Knip unused-code check             |
+| `pnpm lint:types` | TypeScript `--noEmit`              |
+| `pnpm lint:astro` | `astro check` (template + content) |
 
 ## Deployment
 
@@ -57,7 +57,7 @@ serves as the canonical host. DNS for `crate-works.org` must point at the
 GitHub Pages IPs (or `CNAME` to `<owner>.github.io`) — that is configured
 outside this repo.
 
-**First-time setup.** In the repo's *Settings → Pages*, set the source to
+**First-time setup.** In the repo's _Settings → Pages_, set the source to
 "GitHub Actions". Subsequent deploys are automatic.
 
 ## Contributing

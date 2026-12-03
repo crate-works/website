@@ -41,20 +41,20 @@ Information disclosed in connection with any of the Organisation's activities, i
 
 In order to be eligible to be an Organisation project, a project must:
 
-* Be approved by the Steering Committee.
-* Agree to follow the guidance and direction of the Steering Committee.
-* Use only the following outbound licences or agreements unless otherwise approved:
+- Be approved by the Steering Committee.
+- Agree to follow the guidance and direction of the Steering Committee.
+- Use only the following outbound licences or agreements unless otherwise approved:
   - For code, a licence on the Open Source Initiative's list of [Popular Licenses](https://opensource.org/licenses).
   - For data, a licence on the Open Knowledge Foundation's list of [Recommended Conformant Licenses](http://opendefinition.org/licenses/).
   - For specifications, a community developed and maintained specification agreement, such as the [Open Web Foundation Agreements](https://www.openwebfoundation.org/the-agreements) or [Community Specification Agreement](https://github.com/CommunitySpecification/1.0).
-* Include and adhere to the Organisation's policies, including the [code of conduct](/governance/code-of-conduct).
+- Include and adhere to the Organisation's policies, including the [code of conduct](/governance/code-of-conduct).
 
 ## 7. Amendments
 
 Amendments to this charter or the [code of conduct](/governance/code-of-conduct) may only be made with at least a 3/4 affirmative vote of the Steering Committee.
 
 ---
+
 Adapted from [MVG-0.1-beta](https://github.com/github/MVG) by GitHub, licensed under the [CC-BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).
 
-
-[PILARS]: https://w3id.org/ldac/pilars 
+[PILARS]: https://w3id.org/ldac/pilars
