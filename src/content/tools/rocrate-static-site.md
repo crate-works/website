@@ -5,5 +5,5 @@ summary: A tool to create a static website from and RO-Crate file, either a sing
 repo: https://github.com/crate-works/ro-crate-static-site
 site: https://crate-works.github.io/ro-crate-static-site/
 status: beta
-order: 8
+order: 9
 ---

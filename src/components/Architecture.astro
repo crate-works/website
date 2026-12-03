@@ -9,7 +9,7 @@ const layers = [
     title: 'Component: Storage layer',
     body: 'A project starts by choosing a storage layer - a place to put your RO-Crates; a simple set of directories (as used by RasboCrate), or an archival-quality, version-controlled Oxford Common Filesystem Layout (OCFL) or your own storage layer',
     sub: [
-      { label: 'LDaC: Language Data Commons of Australia', href: 'https://www.ldaca.edu.au/' },
+      { label: 'Huexolotl: built for the Language Data Commons of Australia', href: 'https://github.com/crate-works/huexolotl' },
       { label: 'RAPID Community Data Lab', href: 'https://rapid-cdl.edu.au/' },
       { label: 'RaspboCrate', href: 'https://raspbocrate.crate-works.org' },
       { label: 'Nabu: PARADISEC catalogue', href: 'https://paradisec.org.au/' },
@@ -45,7 +45,7 @@ flowchart TB
 
   subgraph ST["Storage Layer"]
     direction TB
-    LDAC["LDaC"]
+    HUEX["Huexolotl (LDaC)"]
     RAPID["RAPID"]
     RAS["RaspboCrate"]
     NABU["Nabu"]
@@ -55,7 +55,7 @@ flowchart TB
     S3("AWS S3")
     FILES("Flat Folders")
 
-    LDAC <--> OCFL  
+    HUEX <--> OCFL  
     RAPID <--> OCFL
     RAS <--> FILES
     NABU <--> S3
@@ -76,7 +76,7 @@ flowchart TB
   classDef tool fill:#ffffff,stroke:#f97316,stroke-width:1.5px,color:#111827,stroke-dasharray: 4 3;
 
   class DP,API,ST,WS main;
-  class ONI,SV,LDAC,RAS,RAPID,NABU,FILES,S3,OCFL option;
+  class ONI,SV,HUEX,RAS,RAPID,NABU,FILES,S3,OCFL option;
 `;
 ---
 
