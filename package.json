@@ -21,7 +21,7 @@
     "astro": "^7.3.8",
     "mermaid": "^12.2.0"
   },
-  "packageManager": "pnpm@12.11.2",
+  "packageManager": "pnpm@12.26.0",
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@biomejs/biome": "^2.5.15",
