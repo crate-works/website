@@ -10,6 +10,12 @@ interface Props {
   status?: Status;
 }
 
+const statusColours: Record<Status, string> = {
+  stable: 'border-green-300 bg-green-50 text-green-800 dark:border-green-800 dark:bg-green-950 dark:text-green-300',
+  beta: 'border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300',
+  preview: 'border-sky-300 bg-sky-50 text-sky-800 dark:border-sky-800 dark:bg-sky-950 dark:text-sky-300',
+};
+
 const { name, tagline, summary, repo, site, status } = Astro.props;
 const titleHref = site ?? repo;
 const statusLabel = status && status[0].toUpperCase() + status.slice(1);
@@ -20,8 +26,8 @@ const statusLabel = status && status[0].toUpperCase() + status.slice(1);
     <h3 class="text-xl font-semibold tracking-tight">
       <a href={titleHref} rel="noopener noreferrer" target="_blank" class="no-underline group-hover:text-accent">{name}</a>
     </h3>
-    {statusLabel && (
-      <span class="shrink-0 text-xs uppercase tracking-wide font-medium px-2 py-0.5 rounded-full border border-border text-muted">{statusLabel}</span>
+    {status && (
+      <span class:list={['shrink-0 text-xs uppercase tracking-wide font-medium px-2 py-0.5 rounded-full border', statusColours[status]]}>{statusLabel}</span>
     )}
   </div>
 
