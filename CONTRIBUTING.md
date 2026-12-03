@@ -15,7 +15,7 @@ Suggestions, fixes, and new content are welcome.
 ## Before opening a PR
 
 See [README.md](./README.md) for local dev setup and the full command list.
-The four linters (`lint:biome`, `lint:knip`, `lint:types`, `lint:astro`) all
+The three linters (`lint:biome`, `lint:knip`, `lint:astro`) all
 need to pass — Lefthook runs them on every commit, and CI re-runs them on
 every PR alongside `pnpm build`.
 
