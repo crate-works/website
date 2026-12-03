@@ -1,8 +1,6 @@
 allowBuilds:
-  esbuild: true
   # Installs the git hooks.
   lefthook: true
-  sharp: true
 
 update:
   githubActions: true
