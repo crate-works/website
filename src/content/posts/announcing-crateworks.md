@@ -42,8 +42,7 @@ Each one solves a real problem that's come up in real research projects. None of
 
 The technical pieces have been quietly compounding for a while. What was missing was an explicit home for them — a place where decisions about the API, and the relationship between the projects could be made openly, by the people doing the work.
 
-CrateWorks adopts the [Minimum Viable Governance](/governance) framework: a small set of public documents — a charter, a code of conduct, a steering committee, a per-project governance policy — that every project agrees to follow. 
-
+CrateWorks adopts the [Minimum Viable Governance](/governance) framework: a small set of public documents — a charter, a code of conduct, a steering committee, a per-project governance policy — that every project agrees to follow.
 
 If you want to know who's responsible for what, or how to bring a new project in, [the documents are right there](/governance) .
 
@@ -57,4 +56,3 @@ In the coming months we'll be:
 - Publishing the next post here — on the API design choices we've made and why.
 
 If your work touches research data and you've been waiting for something like this, we'd love to hear from you. Watch the [GitHub organisation](https://github.com/crate-works), subscribe to the [RSS feed](/rss.xml), or open an issue against the [API spec](https://github.com/crate-works/ro-crate-api).
-

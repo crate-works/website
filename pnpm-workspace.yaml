@@ -1,7 +1,12 @@
-allowBuilds:
-  esbuild: true
-  lefthook: true
-  sharp: true
-
 update:
   githubActions: true
+
+autoDedupe: true
+saveTypes: true
+
+lockfile:
+  includeResolutionSettings: true
+
+allowBuilds:
+  # Installs the git hooks.
+  lefthook: true
