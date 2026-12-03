@@ -5,5 +5,5 @@ summary: A pure-static web app that walks a directory of RO-Crate collections â€
 repo: https://github.com/crate-works/bowerbird
 site: https://bowerbird.crate-works.org
 status: stable
-order: 7
+order: 8
 ---
