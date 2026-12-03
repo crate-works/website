@@ -30,15 +30,14 @@ pnpm dev          # → http://localhost:4321
 
 ## Commands
 
-| Command           | Action                             |
-| ----------------- | ---------------------------------- |
-| `pnpm dev`        | Start dev server                   |
-| `pnpm build`      | Build static site to `./dist/`     |
-| `pnpm preview`    | Preview the built site             |
-| `pnpm lint:biome` | Biome lint + format check          |
-| `pnpm lint:knip`  | Knip unused-code check             |
-| `pnpm lint:types` | TypeScript `--noEmit`              |
-| `pnpm lint:astro` | `astro check` (template + content) |
+| Command           | Action                                  |
+| ----------------- | --------------------------------------- |
+| `pnpm dev`        | Start dev server                        |
+| `pnpm build`      | Build static site to `./dist/`          |
+| `pnpm preview`    | Preview the built site                  |
+| `pnpm lint:biome` | Biome lint + format check               |
+| `pnpm lint:knip`  | Knip unused-code check                  |
+| `pnpm lint:astro` | `astro check` (types, `.astro` + `.ts`) |
 
 ## Deployment
 
